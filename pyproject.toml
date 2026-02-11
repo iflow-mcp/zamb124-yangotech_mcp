@@ -1,9 +1,9 @@
 [project]
-name = "mcp-server-yango-tech"
+name = "iflow-mcp_zamb124-mcp-server-yango-tech"
 version = "0.1.0"
 description = "MCP server for Yango Tech B2B API integration"
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.11"
 authors = [
     {name = "Viktor Shved", email = "zambas124@gmail.com"}
 ]
@@ -41,17 +41,17 @@ mcp-server-yango-tech = "server:main"
 
 [tool.black]
 line-length = 88
-target-version = ['py312']
+target-version = ['py311']
 
 [tool.ruff]
 line-length = 88
-target-version = "py312"
+target-version = "py311"
 select = ["E", "F", "I", "N", "W"]
 ignore = ["E501"]
 
 
 [tool.mypy]
-python_version = "3.12"
+python_version = "3.11"
 strict = true
 warn_return_any = true
 warn_unused_configs = true
